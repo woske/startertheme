@@ -1,0 +1,98 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/main-banner",
+  "version": "1.0.0",
+  "title": "Main Banner",
+  "category": "agency-starter",
+  "icon": "cover-image",
+  "description": "A hero banner with multiple layout options - split or background hero.",
+  "keywords": ["hero", "banner", "header", "landing"],
+  "textdomain": "agency-starter",
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true,
+    "className": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Transform Your Business with Digital Excellence"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "WELCOME TO OUR AGENCY"
+    },
+    "content": {
+      "type": "string",
+      "default": "We help ambitious companies scale with strategy, design, and technology. Let's build something amazing together."
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageId": {
+      "type": "number"
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "layout": {
+      "type": "string",
+      "default": "split",
+      "enum": ["split", "hero"]
+    },
+    "imagePosition": {
+      "type": "string",
+      "default": "right",
+      "enum": ["left", "right"]
+    },
+    "showOverlay": {
+      "type": "boolean",
+      "default": true
+    },
+    "buttonLabel": {
+      "type": "string",
+      "default": "Get Started"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "buttonStyle": {
+      "type": "string",
+      "default": "primary",
+      "enum": ["primary", "secondary", "outline"]
+    },
+    "secondaryButtonLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "secondaryButtonUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "none",
+      "enum": ["none", "light", "dark", "gradient"]
+    },
+    "padding": {
+      "type": "string",
+      "default": "medium",
+      "enum": ["small", "medium", "large"]
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Transform Your Business with Digital Excellence",
+      "subtitle": "WELCOME TO OUR AGENCY",
+      "content": "We help ambitious companies scale with strategy, design, and technology."
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

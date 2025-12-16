@@ -1,0 +1,76 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/process",
+  "version": "1.0.0",
+  "title": "Process",
+  "category": "agency-starter",
+  "icon": "list-view",
+  "description": "Display your process steps in timeline or horizontal layout.",
+  "keywords": ["process", "steps", "timeline", "workflow"],
+  "textdomain": "agency-starter",
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Our Process"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "HOW WE WORK"
+    },
+    "content": {
+      "type": "string",
+      "default": "A streamlined approach that delivers results."
+    },
+    "steps": {
+      "type": "array",
+      "default": [
+        {
+          "number": "1",
+          "title": "Discovery",
+          "description": "We learn about your business, goals, and target audience."
+        },
+        {
+          "number": "2",
+          "title": "Strategy",
+          "description": "We create a comprehensive plan tailored to your needs."
+        },
+        {
+          "number": "3",
+          "title": "Design",
+          "description": "We craft beautiful, user-friendly designs."
+        },
+        {
+          "number": "4",
+          "title": "Launch",
+          "description": "We bring your project to life and beyond."
+        }
+      ]
+    },
+    "layout": {
+      "type": "string",
+      "default": "vertical",
+      "enum": ["vertical", "horizontal"]
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "none"
+    },
+    "padding": {
+      "type": "string",
+      "default": "large"
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Our Process"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

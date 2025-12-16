@@ -1,0 +1,73 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/faq",
+  "version": "1.0.0",
+  "title": "FAQ",
+  "category": "agency-starter",
+  "icon": "editor-help",
+  "description": "Frequently asked questions with accordion.",
+  "keywords": ["faq", "questions", "accordion", "help"],
+  "textdomain": "agency-starter",
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Frequently Asked Questions"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "GOT QUESTIONS?"
+    },
+    "content": {
+      "type": "string",
+      "default": "Find answers to common questions about our services."
+    },
+    "faqs": {
+      "type": "array",
+      "default": [
+        {
+          "question": "What services do you offer?",
+          "answer": "We offer web design, development, digital marketing, and consulting services tailored to your business needs."
+        },
+        {
+          "question": "How long does a typical project take?",
+          "answer": "Project timelines vary based on scope, but most websites take 4-8 weeks from start to launch."
+        },
+        {
+          "question": "Do you offer ongoing support?",
+          "answer": "Yes, we offer various maintenance and support packages to keep your site running smoothly."
+        }
+      ]
+    },
+    "blockWidth": {
+      "type": "string",
+      "default": "normal",
+      "enum": ["narrow", "normal", "wide"]
+    },
+    "allowMultiple": {
+      "type": "boolean",
+      "default": false
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "light"
+    },
+    "padding": {
+      "type": "string",
+      "default": "large"
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Frequently Asked Questions"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/cta",
+  "version": "1.0.0",
+  "title": "Call to Action",
+  "category": "agency-starter",
+  "icon": "megaphone",
+  "description": "A call-to-action section with centered or split layout.",
+  "keywords": ["cta", "call to action", "banner"],
+  "textdomain": "agency-starter",
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Ready to Transform Your Business?"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "GET STARTED TODAY"
+    },
+    "content": {
+      "type": "string",
+      "default": "Join hundreds of companies that have accelerated their growth with our solutions."
+    },
+    "layout": {
+      "type": "string",
+      "default": "centered",
+      "enum": ["centered", "split"]
+    },
+    "buttonLabel": {
+      "type": "string",
+      "default": "Get Started"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "buttonStyle": {
+      "type": "string",
+      "default": "secondary",
+      "enum": ["primary", "secondary", "outline"]
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "gradient",
+      "enum": ["none", "light", "dark", "gradient"]
+    },
+    "padding": {
+      "type": "string",
+      "default": "large",
+      "enum": ["small", "medium", "large"]
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Ready to Transform Your Business?",
+      "subtitle": "GET STARTED TODAY"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/services",
+  "version": "1.0.0",
+  "title": "Services",
+  "category": "agency-starter",
+  "icon": "grid-view",
+  "description": "Display services in a card grid layout.",
+  "keywords": ["services", "features", "cards", "grid"],
+  "textdomain": "agency-starter",
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Our Services"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "WHAT WE OFFER"
+    },
+    "content": {
+      "type": "string",
+      "default": "We provide comprehensive solutions to help your business thrive in the digital age."
+    },
+    "services": {
+      "type": "array",
+      "default": [
+        {
+          "title": "Web Design",
+          "description": "Beautiful, responsive websites that convert visitors into customers.",
+          "icon": "paintbrush",
+          "link": ""
+        },
+        {
+          "title": "Development",
+          "description": "Custom web applications built with modern technologies.",
+          "icon": "code",
+          "link": ""
+        },
+        {
+          "title": "Marketing",
+          "description": "Data-driven strategies to grow your online presence.",
+          "icon": "chart-line",
+          "link": ""
+        }
+      ]
+    },
+    "columns": {
+      "type": "number",
+      "default": 3,
+      "enum": [2, 3, 4]
+    },
+    "cardStyle": {
+      "type": "string",
+      "default": "elevated",
+      "enum": ["bordered", "elevated"]
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "none"
+    },
+    "padding": {
+      "type": "string",
+      "default": "large"
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Our Services",
+      "subtitle": "WHAT WE OFFER"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

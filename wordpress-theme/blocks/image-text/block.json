@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/image-text",
+  "version": "1.0.0",
+  "title": "Image + Text",
+  "category": "agency-starter",
+  "icon": "align-pull-left",
+  "description": "Image and text side by side.",
+  "textdomain": "agency-starter",
+  "supports": { "align": ["wide", "full"], "html": false, "anchor": true },
+  "attributes": {
+    "title": { "type": "string", "default": "About Our Company" },
+    "subtitle": { "type": "string", "default": "WHO WE ARE" },
+    "content": { "type": "string", "default": "We are a team of passionate professionals dedicated to delivering exceptional results." },
+    "imageUrl": { "type": "string", "default": "" },
+    "imageId": { "type": "number" },
+    "image2Url": { "type": "string", "default": "" },
+    "imageLocation": { "type": "string", "default": "right", "enum": ["left", "right"] },
+    "imageShape": { "type": "string", "default": "rounded", "enum": ["rounded", "square"] },
+    "buttonLabel": { "type": "string", "default": "Learn More" },
+    "buttonUrl": { "type": "string", "default": "#" },
+    "buttonStyle": { "type": "string", "default": "primary" },
+    "backgroundColor": { "type": "string", "default": "none" },
+    "padding": { "type": "string", "default": "large" }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

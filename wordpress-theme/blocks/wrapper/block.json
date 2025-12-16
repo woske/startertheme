@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/wrapper",
+  "version": "1.0.0",
+  "title": "Section Wrapper",
+  "category": "agency-starter",
+  "icon": "editor-table",
+  "description": "Wrapper with title/subtitle that allows nested blocks.",
+  "textdomain": "agency-starter",
+  "supports": { "align": ["wide", "full"], "html": false },
+  "attributes": {
+    "title": { "type": "string", "default": "" },
+    "subtitle": { "type": "string", "default": "" },
+    "blockWidth": { "type": "string", "default": "normal" },
+    "backgroundColor": { "type": "string", "default": "none" },
+    "padding": { "type": "string", "default": "large" }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

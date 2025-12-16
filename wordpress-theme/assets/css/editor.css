@@ -1,0 +1,101 @@
+/**
+ * Agency Starter Theme - Editor Styles
+ * 
+ * Additional styles for the block editor
+ */
+
+/* Import block styles in editor */
+@import url('./blocks.css');
+
+/* ==========================================================================
+   Editor-Specific Adjustments
+   ========================================================================== */
+
+.editor-styles-wrapper {
+    font-family: var(--wp--preset--font-family--body);
+}
+
+/* Block placeholders */
+.wp-block-agency-starter-main-banner .block-editor-block-list__layout,
+.wp-block-agency-starter-cta .block-editor-block-list__layout,
+.wp-block-agency-starter-services .block-editor-block-list__layout {
+    padding: var(--wp--preset--spacing--30);
+}
+
+/* Placeholder state styling */
+.as-block-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--wp--preset--spacing--50);
+    background-color: var(--wp--preset--color--light);
+    border: 2px dashed var(--wp--preset--color--light-medium);
+    border-radius: var(--wp--custom--card--border-radius);
+    text-align: center;
+}
+
+.as-block-placeholder__icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: var(--wp--preset--spacing--20);
+    color: var(--wp--preset--color--text-muted);
+}
+
+.as-block-placeholder__title {
+    font-family: var(--wp--preset--font-family--heading);
+    font-size: var(--wp--preset--font-size--x-large);
+    font-weight: 700;
+    margin-bottom: var(--wp--preset--spacing--10);
+    color: var(--wp--preset--color--text-primary);
+}
+
+.as-block-placeholder__description {
+    color: var(--wp--preset--color--text-muted);
+    max-width: 400px;
+}
+
+/* Inspector panel custom styles */
+.agency-starter-panel .components-panel__body-title {
+    font-family: var(--wp--preset--font-family--heading);
+}
+
+/* Block toolbar enhancements */
+.wp-block[data-type^="agency-starter/"] .block-editor-block-toolbar {
+    background-color: var(--wp--preset--color--primary);
+}
+
+/* Repeater field styles in inspector */
+.as-repeater-item {
+    background-color: var(--wp--preset--color--light);
+    padding: var(--wp--preset--spacing--20);
+    border-radius: 4px;
+    margin-bottom: var(--wp--preset--spacing--10);
+    border: 1px solid var(--wp--preset--color--light-medium);
+}
+
+.as-repeater-item__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--wp--preset--spacing--10);
+}
+
+.as-repeater-item__title {
+    font-weight: 600;
+    font-size: var(--wp--preset--font-size--small);
+}
+
+/* Block selection outline */
+.wp-block[data-type^="agency-starter/"].is-selected {
+    outline: 2px solid var(--wp--preset--color--primary);
+    outline-offset: 2px;
+}
+
+/* Preview mode enhancements */
+.as-editor-preview {
+    background-color: var(--wp--preset--color--white);
+    padding: var(--wp--preset--spacing--30);
+    border-radius: var(--wp--custom--card--border-radius);
+    box-shadow: var(--wp--custom--card--shadow-small);
+}

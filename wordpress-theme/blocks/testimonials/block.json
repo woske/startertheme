@@ -1,0 +1,74 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "agency-starter/testimonials",
+  "version": "1.0.0",
+  "title": "Testimonials",
+  "category": "agency-starter",
+  "icon": "format-quote",
+  "description": "Display client testimonials in a grid layout.",
+  "keywords": ["testimonials", "reviews", "quotes", "clients"],
+  "textdomain": "agency-starter",
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "What Our Clients Say"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "TESTIMONIALS"
+    },
+    "content": {
+      "type": "string",
+      "default": "Don't just take our word for it."
+    },
+    "testimonials": {
+      "type": "array",
+      "default": [
+        {
+          "quote": "Working with this team was an absolute pleasure. They delivered beyond our expectations.",
+          "name": "Sarah Johnson",
+          "role": "CEO, TechStart",
+          "photo": ""
+        },
+        {
+          "quote": "Professional, creative, and results-driven. Highly recommend their services.",
+          "name": "Michael Chen",
+          "role": "Marketing Director",
+          "photo": ""
+        },
+        {
+          "quote": "Our website traffic increased by 200% after the redesign. Incredible ROI.",
+          "name": "Emily Davis",
+          "role": "Founder, GrowthCo",
+          "photo": ""
+        }
+      ]
+    },
+    "columns": {
+      "type": "number",
+      "default": 3,
+      "enum": [1, 2, 3]
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "light"
+    },
+    "padding": {
+      "type": "string",
+      "default": "large"
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "What Our Clients Say"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
